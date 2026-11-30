@@ -1,0 +1,11 @@
+{
+  "id": "steamgriddb-console",
+  "name": "Console Icon Pack",
+  "author": "Zukadote",
+  "kind": "icons",
+  "description": "Game scenes with each console's logo, from Zukadote's collection on SteamGridDB. Mirmire downloads it from SteamGridDB on your device.",
+  "builder": "console-icon-pack",
+  "source": "https://www.steamgriddb.com/collection/25735/icons",
+  "megabytes": 6,
+  "credit": "Console Icon Pack by Zukadote, on SteamGridDB. The characters and logos it shows belong to their owners, so this catalog lists the pack without hosting it."
+}

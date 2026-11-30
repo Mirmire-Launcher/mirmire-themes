@@ -1,0 +1,11 @@
+{
+  "id": "iconic",
+  "name": "Iconic",
+  "author": "Siddy212",
+  "kind": "theme",
+  "description": "Character art for every console, from Siddy212's ES-DE theme, with its sounds and font. Mirmire downloads it from the author's repository and converts it on your device.",
+  "builder": "iconic",
+  "source": "https://github.com/Siddy212/iconic-es-de",
+  "megabytes": 13,
+  "credit": "Iconic for ES-DE by Siddy212, CC0-1.0. The characters and console logos it shows belong to their owners, so this catalog lists the theme without hosting it."
+}

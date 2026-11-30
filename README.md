@@ -1,0 +1,95 @@
+# Mirmire themes
+
+The themes and theme add-ons [Mirmire](https://github.com/Mirmire-Launcher/mirmire) lists in **Settings › Themes**. A **theme** sets Mirmire's colors, shapes, wallpaper, console art and sounds. A **theme add-on** changes one part of that and works with any theme: today that means **console icon packs**. Anyone can add either here with a pull request.
+
+## Themes
+
+| Theme | What it looks like | By |
+|---|---|---|
+| [Neon Pocket](themes/neon-pocket) | Mint and violet on deep navy, with cut corners and a monospace face. Colors only: it keeps your wallpaper, icons and sounds. | Mirmire |
+| [Iconic](linked/iconic.json) | Character art for every console, with its own sounds and font. **Listed, not hosted:** Mirmire downloads it from the author's repository and converts it on your device. | [Siddy212](https://github.com/Siddy212/iconic-es-de) |
+
+## Theme add-ons
+
+| Add-on | Kind | What it is | By |
+|---|---|---|---|
+| [KyleBing](addons/kylebing) | Console icons | Clean drawings of each console, in color. These come with Mirmire, as the icons used when a theme or pack has none. | [KyleBing](https://github.com/KyleBing/retro-game-console-icons) and [RetroArch assets](https://github.com/libretro/retroarch-assets) contributors, CC BY 4.0 |
+| [Console Icon Pack](linked/steamgriddb-console.json) | Console icons | Game scenes with each console's logo. **Listed, not hosted:** Mirmire downloads it from SteamGridDB on your device. | [Zukadote](https://www.steamgriddb.com/collection/25735/icons) |
+
+## Install one
+
+In Mirmire, open **Settings › Themes**. Under **Available themes** or **Available add-ons**, pick one and press **Install**. It's downloaded, checked, and selected straight away. To go back, choose another theme or icon pack on the same page; **Manage installed themes** and **Installed icon packs** remove what you added.
+
+Have a ZIP from somewhere else? **Add a theme ZIP** and **Add an icon pack ZIP** are on the same page.
+
+## Add your theme
+
+A theme is a folder with a `theme.json` and whatever it uses: a wallpaper, console backdrops and icons, sounds, music, a font. [Make your own themes and icon packs](https://github.com/Mirmire-Launcher/mirmire/blob/main/docs/CREATING.md) explains how, [THEMES.md](https://github.com/Mirmire-Launcher/mirmire/blob/main/docs/THEMES.md) has every field, and [Theme Studio](https://mirmire-launcher.github.io/mirmire/theme-maker/) builds one in your browser with a live preview.
+
+1. **Fork** this repository.
+2. **Add a folder** `themes/<your-theme-id>/` with your theme's files, unzipped, and `theme.json` at its top. The folder's name must be the `id` in `theme.json`. Add a `"description"` to `theme.json`: one or two sentences on what it looks like.
+3. **Add a preview** (optional): a screenshot named `preview.jpg`, `preview.png` or `preview.webp` in the folder. Without one, Mirmire shows the theme's colors.
+4. **Check it:**
+
+   ```bash
+   python3 tools/build.py --check
+   ```
+
+5. **Try it in Mirmire.** Build the ZIP and add it with **Settings › Themes › Add a theme ZIP**:
+
+   ```bash
+   python3 tools/build.py
+   ```
+
+   The ZIP is `dist/<your-theme-id>.zip`.
+6. **Open a pull request** against `main`. Say what the theme is and where its artwork, sounds and font come from, and add a row to the table above. A screenshot in `screenshots/` is welcome.
+
+When the pull request is merged, the theme appears in Mirmire within a few minutes. To change it later, open another pull request.
+
+## Add an icon pack
+
+The same steps, in `addons/<your-pack-id>/`, with a `pack.json`:
+
+```json
+{
+  "id": "pixel-consoles",
+  "name": "Pixel Consoles",
+  "author": "Your name",
+  "description": "Every console as 32×32 pixel art."
+}
+```
+
+Name each icon after its console and Mirmire matches them: `snes.png`, `psx.png`, `n64.png`, `megadrive.png`… The short names other frontends use (`SFC.png`, `MD.png`, `PS.png`) work too, as do PNG, WebP and JPEG. For files named some other way, list them in `pack.json`: `"icons": { "snes": "art/super-nintendo.png" }`. A pack needs icons for at least three consoles; consoles it doesn't cover keep the KyleBing icons.
+
+Try it with **Settings › Themes › Add an icon pack ZIP**.
+
+## What a pull request needs
+
+The check on every pull request runs `tools/build.py --check`. It passes when:
+
+- `theme.json` or `pack.json` has an `id`, `name`, `author` and `description`.
+- The folder is named after the `id`: lowercase letters, numbers and dashes.
+- A theme has at least one color, written like `#7C9CFF`, and `"version": 1` (the theme format).
+- An icon pack has icons for at least three consoles.
+- Every file is one a theme uses (images, video, sounds, music, fonts, JSON, or a README), and the folder is under 50 MB. A bigger theme can still be shared as a ZIP.
+
+A maintainer then looks at it. These are the rules:
+
+- **Only what you may share.** Artwork, sounds, music and fonts must be yours, or under a license that lets anyone redistribute them. Say where each comes from in your pull request, and put credits and license texts in the folder (a `CREDITS.md` is enough).
+- **No one else's characters or logos.** A license can only cover what its author owns: a pack that shows game characters, box art or console makers' logos can't be hosted here, whatever license it carries. See [Listed, not hosted](#listed-not-hosted) for what's possible instead.
+- **It reads well.** Text is legible on its backgrounds, in the list and on a TV. Theme Studio's checks help.
+- **One theme or add-on per pull request**, and change only your own folder, your screenshots and the tables above.
+
+## Listed, not hosted
+
+Iconic and Console Icon Pack show characters and console logos that belong to other people, so their files aren't in this repository. Each has a small file in `linked/` that says what it is and where it comes from, and Mirmire has a converter for each (`"builder"`) that downloads the files from the author's own source and puts the pack together on the device. Nothing of theirs is stored or served from here.
+
+A new linked entry needs its converter added to Mirmire first, so it starts as an issue on [Mirmire](https://github.com/Mirmire-Launcher/mirmire/issues), not a pull request here.
+
+## How it works
+
+- `themes/` and `addons/` hold each hosted theme's and add-on's files. `linked/` holds the entries that are listed without being hosted.
+- `tools/build.py` checks them and builds `dist/index.json`, one ZIP per hosted entry, and small previews.
+- On every push to `main`, the **Publish catalog** workflow puts those on the `dist` branch. Mirmire reads `index.json` from there and downloads a ZIP when a player installs it, checking it against the checksum in the index.
+
+Themes and icon packs are pictures, sounds and settings: unlike plugins, they run no code.

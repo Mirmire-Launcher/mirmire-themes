@@ -1,0 +1,32 @@
+{
+  "id": "neon-pocket",
+  "name": "Neon Pocket",
+  "author": "Mirmire",
+  "version": 1,
+  "description": "Mint and violet on deep navy, with cut corners and a monospace face. Colors only: it keeps your wallpaper, icons and sounds.",
+  "dark": true,
+  "colors": {
+    "primary": "#8BE4C8",
+    "onPrimary": "#08251F",
+    "primaryContainer": "#213F45",
+    "onPrimaryContainer": "#D6FFF2",
+    "secondary": "#BAA5FF",
+    "background": "#101321",
+    "onBackground": "#E9EDFF",
+    "surface": "#101321",
+    "onSurface": "#E9EDFF",
+    "surfaceContainer": "#1D2439",
+    "surfaceVariant": "#29334E",
+    "onSurfaceVariant": "#BFCBE1"
+  },
+  "style": {
+    "cardShape": "cut:10",
+    "cardBorder": "#556A91",
+    "focusedBorderWidth": 3,
+    "font": "monospace",
+    "headerStyle": "BOLD_CAPS"
+  },
+  "assets": {
+    "systemIcons": {}
+  }
+}
