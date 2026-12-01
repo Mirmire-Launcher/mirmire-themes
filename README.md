@@ -16,9 +16,23 @@ The themes and theme add-ons [Mirmire](https://github.com/Mirmire-Launcher/mirmi
 | [KyleBing](addons/kylebing) | Console icons | Clean drawings of each console, in color. These come with Mirmire, as the icons used when a theme or pack has none. | [KyleBing](https://github.com/KyleBing/retro-game-console-icons) and [RetroArch assets](https://github.com/libretro/retroarch-assets) contributors, CC BY 4.0 |
 | [Console Icon Pack](linked/steamgriddb-console.json) | Console icons | Game scenes with each console's logo. **Listed, not hosted:** Mirmire downloads it from SteamGridDB on your device. | [Zukadote](https://www.steamgriddb.com/collection/25735/icons) |
 
+### Neon Pocket
+
+Mint and violet on deep navy: cut corners on every card, a monospace face, and section names in bold capitals. It sets colors and shapes only, so the wallpaper, console icons and sounds you already have stay as they are (here, a synthwave wallpaper and the KyleBing icons).
+
+![Neon Pocket on All games: mint highlights, cut-corner cards and a monospace face over a synthwave wallpaper](screenshots/neon-pocket.jpg)
+
+### KyleBing
+
+A clean drawing of each console, in color, on a transparent background, so they sit on any theme. They come with Mirmire, for every console a theme or pack has no icon for, and are here as the example of a theme add-on.
+
+![KyleBing icons along Mirmire's console strip: Genesis, N64, NES, PS2, Steam and SNES (DOS and Streaming are Mirmire's own)](screenshots/kylebing.jpg)
+
 ## Install one
 
-In Mirmire, open **Settings › Themes**. Under **Available themes** or **Available add-ons**, pick one and press **Install**. It's downloaded, checked, and selected straight away. To go back, choose another theme or icon pack on the same page; **Manage installed themes** and **Installed icon packs** remove what you added.
+In Mirmire, open **Settings › Themes**. Under **Available themes** or **Available add-ons**, pick one and press **Install**. It's downloaded, checked, and selected straight away.
+
+![Settings › Themes with Neon Pocket under Available themes, ready to install](screenshots/catalog.jpg) To go back, choose another theme or icon pack on the same page; **Manage installed themes** and **Installed icon packs** remove what you added.
 
 Have a ZIP from somewhere else? **Add a theme ZIP** and **Add an icon pack ZIP** are on the same page.
 
