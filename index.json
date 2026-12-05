@@ -1,0 +1,65 @@
+{
+  "entries": [
+    {
+      "id": "neon-pocket",
+      "name": "Neon Pocket",
+      "author": "Mirmire",
+      "description": "Mint and violet on deep navy, with cut corners and a monospace face. Colors only: it keeps your wallpaper, icons and sounds.",
+      "kind": "theme",
+      "zip": "neon-pocket.zip",
+      "bytes": 535,
+      "sha256": "73e31e677b6e56bf67dbda846c62a534c8e6a35c3c61e629eb6ad723fe3a1f9d",
+      "dark": true,
+      "colors": {
+        "primary": "#8BE4C8",
+        "onPrimary": "#08251F",
+        "secondary": "#BAA5FF",
+        "background": "#101321",
+        "surface": "#101321",
+        "onSurface": "#E9EDFF",
+        "surfaceVariant": "#29334E",
+        "onSurfaceVariant": "#BFCBE1"
+      }
+    },
+    {
+      "id": "kylebing",
+      "name": "KyleBing",
+      "author": "KyleBing and RetroArch assets contributors",
+      "description": "Clean drawings of each console, in color. These are the icons Mirmire uses when a theme or pack has none, so you already have them: they're here as the example of a theme add-on.",
+      "kind": "icons",
+      "zip": "kylebing.zip",
+      "bytes": 1631657,
+      "sha256": "5f2389b42b9af3c894cea88d07e3a230e089929659c3915105cd15149fcb1733",
+      "consoles": 36,
+      "previews": [
+        "previews/kylebing-snes.png",
+        "previews/kylebing-psx.png",
+        "previews/kylebing-n64.png",
+        "previews/kylebing-megadrive.png"
+      ],
+      "included": true
+    },
+    {
+      "id": "iconic",
+      "name": "Iconic",
+      "author": "Siddy212",
+      "description": "Character art for every console, from Siddy212's ES-DE theme, with its sounds and font. Mirmire downloads it from the author's repository and converts it on your device.",
+      "kind": "theme",
+      "builder": "iconic",
+      "source": "https://github.com/Siddy212/iconic-es-de",
+      "megabytes": 13,
+      "credit": "Iconic for ES-DE by Siddy212, CC0-1.0. The characters and console logos it shows belong to their owners, so this catalog lists the theme without hosting it."
+    },
+    {
+      "id": "steamgriddb-console",
+      "name": "Console Icon Pack",
+      "author": "Zukadote",
+      "description": "Game scenes with each console's logo, from Zukadote's collection on SteamGridDB. Mirmire downloads it from SteamGridDB on your device.",
+      "kind": "icons",
+      "builder": "console-icon-pack",
+      "source": "https://www.steamgriddb.com/collection/25735/icons",
+      "megabytes": 6,
+      "credit": "Console Icon Pack by Zukadote, on SteamGridDB. The characters and logos it shows belong to their owners, so this catalog lists the pack without hosting it."
+    }
+  ]
+}
