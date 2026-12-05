@@ -2,6 +2,18 @@
 
 The themes and theme add-ons [Mirmire](https://github.com/Mirmire-Launcher/mirmire) lists in **Settings › Themes**. A **theme** sets Mirmire's colors, shapes, wallpaper, console art and sounds. A **theme add-on** changes one part of that and works with any theme: today that means **console icon packs**. Anyone can add either here with a pull request.
 
+<p align="center">
+  <a href="https://mirmire-launcher.github.io/mirmire/theme-maker/"><b>🎨 Theme Studio</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Mirmire-Launcher/mirmire/blob/main/docs/CREATING.md"><b>📖 Make your own</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Mirmire-Launcher/mirmire/blob/main/docs/THEMES.md"><b>🧾 Theme format</b></a>
+  &nbsp;·&nbsp;
+  <a href="#add-your-theme"><b>➕ Add yours</b></a>
+</p>
+
+Mirmire comes with 15 themes of its own. This catalog is where everyone else's go: install one in a press, or make one in [Theme Studio](https://mirmire-launcher.github.io/mirmire/theme-maker/), in your browser, with a live preview of the app.
+
 ## Themes
 
 | Theme | What it looks like | By |
@@ -107,3 +119,13 @@ A new linked entry needs its converter added to Mirmire first, so it starts as a
 - On every push to `main`, the **Publish catalog** workflow puts those on the `dist` branch. Mirmire reads `index.json` from there and downloads a ZIP when a player installs it, checking it against the checksum in the index.
 
 Themes and icon packs are pictures, sounds and settings: unlike plugins, they run no code.
+
+## The Mirmire family
+
+| | |
+|---|---|
+| **[mirmire](https://github.com/Mirmire-Launcher/mirmire)** | The launcher: releases, the user guide and the website |
+| **[mirmire-plugins](https://github.com/Mirmire-Launcher/mirmire-plugins)** | The plugin catalog: widgets and Big Picture styles |
+| **[mirmire-themes](https://github.com/Mirmire-Launcher/mirmire-themes)** | This catalog |
+| **[mirmire-dashboard](https://github.com/Mirmire-Launcher/mirmire-dashboard)** | The Home page and its plugins as a light dashboard app, without the games |
+| **[mirmire-cartouche](https://github.com/Mirmire-Launcher/mirmire-cartouche)** | The 3D Big Picture, an open-source fork of Cartouche |
