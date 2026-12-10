@@ -108,6 +108,12 @@ def check_theme(folder: Path):
         for k, v in colors.items():
             if not isinstance(v, str) or not COLOR.match(v):
                 problems.append(f'"colors.{k}" must be a color like "#7C9CFF"')
+    bp = m.get("bigPicture")
+    if bp is not None and (not isinstance(bp, str) or not ID.match(bp)):
+        problems.append('"bigPicture" is the id of a Big Picture in the plugin catalog, such as "frost"')
+    style = m.get("style", {})
+    if isinstance(style, dict) and "glass" in style and not isinstance(style["glass"], bool):
+        problems.append('"style.glass" is true or false')
     return m, files_of(folder, problems), problems
 
 

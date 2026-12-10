@@ -18,6 +18,7 @@ Mirmire comes with 15 themes of its own. This catalog is where everyone else's g
 
 | Theme | What it looks like | By |
 |---|---|---|
+| [Frost](themes/frost) | Clear glass cards, tiles and popups with bright rims over soft glows of icy blue, violet and teal. Offers the Frost Big Picture to go with it. | Mirmire |
 | [Neon Pocket](themes/neon-pocket) | Mint and violet on deep navy, with cut corners and a monospace face. Colors only: it keeps your wallpaper, icons and sounds. | Mirmire |
 | [Iconic](linked/iconic.json) | Character art for every console, with its own sounds and font. **Listed, not hosted:** Mirmire downloads it from the author's repository and converts it on your device. | [Siddy212](https://github.com/Siddy212/iconic-es-de) |
 
@@ -27,6 +28,12 @@ Mirmire comes with 15 themes of its own. This catalog is where everyone else's g
 |---|---|---|---|
 | [KyleBing](addons/kylebing) | Console icons | Clean drawings of each console, in color. These come with Mirmire, as the icons used when a theme or pack has none. | [KyleBing](https://github.com/KyleBing/retro-game-console-icons) and [RetroArch assets](https://github.com/libretro/retroarch-assets) contributors, CC BY 4.0 |
 | [Console Icon Pack](linked/steamgriddb-console.json) | Console icons | Game scenes with each console's logo. **Listed, not hosted:** Mirmire downloads it from SteamGridDB on your device. | [Zukadote](https://www.steamgriddb.com/collection/25735/icons) |
+
+### Frost
+
+Panes of clear glass over soft glows of icy blue, violet and teal: cards, tiles, Home panels and popups are see-through with a bright rim, and popups blur the screen behind them on Android 12 and later. When you choose Frost, Mirmire asks whether to use the [Frost Big Picture](https://github.com/Mirmire-Launcher/mirmire-plugins/tree/main/plugins/frost) too, and installs it from the plugin catalog if you say yes; **Not now** keeps the Big Picture you have.
+
+![Frost on All games: see-through cards with bright rims over blue, violet and teal glows](screenshots/frost.jpg)
 
 ### Neon Pocket
 

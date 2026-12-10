@@ -1,0 +1,37 @@
+{
+  "id": "frost",
+  "name": "Frost",
+  "author": "Mirmire",
+  "version": 1,
+  "description": "Panes of clear glass over soft glows of icy blue, violet and teal: cards, tiles and popups you can see through, with bright rims. Goes with the Frost Big Picture, which it offers when you choose it.",
+  "dark": true,
+  "bigPicture": "frost",
+  "colors": {
+    "primary": "#9CC2FF",
+    "onPrimary": "#06162E",
+    "primaryContainer": "#2A4C86",
+    "onPrimaryContainer": "#E1ECFF",
+    "secondary": "#C3B1FF",
+    "background": "#0B1020",
+    "onBackground": "#EEF2FF",
+    "surface": "#141B30",
+    "onSurface": "#EEF2FF",
+    "surfaceContainer": "#1E2846",
+    "surfaceContainerHigh": "#2C3A63",
+    "surfaceVariant": "#2A3557",
+    "onSurfaceVariant": "#C8D3EE",
+    "outline": "#8A9BC4",
+    "lights": "#6FA0FF",
+    "lightsRight": "#A88BFF"
+  },
+  "style": {
+    "cardShape": "rounded:18",
+    "focusedBorderWidth": 2,
+    "focus": "outline",
+    "focusColor": "#DCE8FF",
+    "glass": true
+  },
+  "assets": {
+    "wallpaper": "wallpaper.jpg"
+  }
+}
