@@ -84,7 +84,7 @@ A theme is a folder with a `theme.json` and whatever it uses: a wallpaper, conso
    ```
 
    The ZIP is `dist/<your-theme-id>.zip`.
-6. **Open a pull request** against `main`. Say what the theme is and where its artwork, sounds and font come from, and add a row to the table above. Add a screenshot too, as `screenshots/<your-theme-id>.jpg` (more go in `<your-theme-id>-2.jpg` to `-6.jpg`): Mirmire shows them, with your description, before a player installs it.
+6. **Open a pull request** against `main`. Say what the theme is and where its artwork, sounds and font come from, and add a row to the table above. Add a screenshot too, as `screenshots/<your-theme-id>.jpg` (more go in `<your-theme-id>-2.jpg` to `-6.jpg`): Mirmire shows them, with your description, before a player installs it. For the picture beside its name in the list, add a square `icons/<your-theme-id>.png` (192 × 192, drawn to the edges: Mirmire rounds the corners); without one the list shows your theme's colors as dots.
 
 When the pull request is merged, the theme appears in Mirmire within a few minutes. To change it later, open another pull request.
 

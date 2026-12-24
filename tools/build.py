@@ -167,6 +167,17 @@ def hosted(m, kind, folder, files, extra):
             "zip": target.name, "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest(), "screenshots": screenshots(m), **extra}
 
 
+def icon(m):
+    """The picture beside its name in Mirmire's list: icons/<id>.png (or .webp, .jpg), a full square that Mirmire rounds.
+    It stays out of the ZIP. Without one the list shows a theme's colors as dots."""
+    found = next((f for t in ("png", "webp", "jpg") if (f := ROOT / "icons" / f"{m['id']}.{t}").is_file()), None)
+    if not found:
+        return {}
+    name = f"previews/{found.name}"
+    (DIST / name).write_bytes(found.read_bytes())
+    return {"previews": [name]}
+
+
 def screenshots(m):
     """Its pictures: screenshots/<id>.jpg, then <id>-2.jpg, <id>-3.jpg and so on. Mirmire shows them before it's installed."""
     name = re.compile(re.escape(m["id"]) + r"(-[2-6])?\.(png|jpe?g|webp)")
@@ -212,6 +223,7 @@ def main():
             name = f"previews/{m['id']}{preview.suffix.lower()}"
             (DIST / name).write_bytes(preview.read_bytes())
             extra["previews"] = [name]
+        extra |= icon(m)
         entries.append(hosted(m, "theme", folder, files, extra))
 
     for folder in sorted(p for p in (ROOT / "addons").iterdir() if p.is_dir()) if (ROOT / "addons").is_dir() else []:
@@ -232,7 +244,7 @@ def main():
         if not report(f"linked/{path.name}", problems, m) or only_check:
             continue
         entries.append({"id": m["id"], "name": m["name"], "author": m["author"], "description": m["description"], "kind": m["kind"],
-                        "builder": m["builder"], "source": m["source"], "megabytes": m["megabytes"], "credit": m["credit"], "screenshots": screenshots(m)})
+                        "builder": m["builder"], "source": m["source"], "megabytes": m["megabytes"], "credit": m["credit"], "screenshots": screenshots(m), **icon(m)})
 
     if failed:
         sys.exit(1)
