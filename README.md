@@ -31,7 +31,7 @@ Mirmire comes with 15 themes of its own. This catalog is where everyone else's g
 
 ### Frost
 
-Panes of clear glass over soft glows of icy blue, violet and teal: cards, tiles, Home panels and popups are see-through with a bright rim, and popups blur the screen behind them on Android 12 and later. When you choose Frost, Mirmire asks whether to use the [Frost Big Picture](https://github.com/Mirmire-Launcher/mirmire-plugins/tree/main/plugins/frost) too, and installs it from the plugin catalog if you say yes; **Not now** keeps the Big Picture you have.
+Panes of clear glass over soft glows of icy blue, violet and teal: cards, tiles, Home panels and popups are see-through with a bright rim, and popups blur the screen behind them on Android 12 and later. When you install Frost, Mirmire asks whether to get the [Frost Big Picture](https://github.com/Mirmire-Launcher/mirmire-plugins/tree/main/plugins/frost) too, before downloading anything; **Just the theme** keeps the Big Picture you have.
 
 ![Frost on All games: see-through cards with bright rims over blue, violet and teal glows](screenshots/frost.jpg)
 
@@ -75,7 +75,7 @@ A theme is a folder with a `theme.json` and whatever it uses: a wallpaper, conso
    ```
 
    The ZIP is `dist/<your-theme-id>.zip`.
-6. **Open a pull request** against `main`. Say what the theme is and where its artwork, sounds and font come from, and add a row to the table above. A screenshot in `screenshots/` is welcome.
+6. **Open a pull request** against `main`. Say what the theme is and where its artwork, sounds and font come from, and add a row to the table above. Add a screenshot too, as `screenshots/<your-theme-id>.jpg` (more go in `<your-theme-id>-2.jpg` to `-6.jpg`): Mirmire shows them, with your description, before a player installs it.
 
 When the pull request is merged, the theme appears in Mirmire within a few minutes. To change it later, open another pull request.
 
@@ -104,7 +104,7 @@ The check on every pull request runs `tools/build.py --check`. It passes when:
 - The folder is named after the `id`: lowercase letters, numbers and dashes.
 - A theme has at least one color, written like `#7C9CFF`, and `"version": 1` (the theme format).
 - An icon pack has icons for at least three consoles.
-- Every file is one a theme uses (images, video, sounds, music, fonts, JSON, or a README), and the folder is under 50 MB. A bigger theme can still be shared as a ZIP.
+- Every file is one a theme uses (images, video, sounds, music, fonts, JSON, or a README), and the folder is under 95 MB. A bigger theme can still be shared as a ZIP.
 
 A maintainer then looks at it. These are the rules:
 

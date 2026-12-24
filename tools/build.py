@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 
-MAX_BYTES = 50 * 1024 * 1024  # a hosted theme or add-on; bigger ones can be shared as a ZIP instead
+MAX_BYTES = 95 * 1024 * 1024  # a hosted theme or add-on (GitHub takes files up to 100 MB); bigger ones can be shared as a ZIP instead
 ID = re.compile(r"^[a-z0-9][a-z0-9-]{1,47}$")
 COLOR = re.compile(r"^#[0-9A-Fa-f]{6}([0-9A-Fa-f]{2})?$")
 IMAGES = {"png", "webp", "jpg", "jpeg"}
@@ -164,7 +164,16 @@ def hosted(m, kind, folder, files, extra):
     pack(folder, files, target)
     data = target.read_bytes()
     return {"id": m["id"], "name": m["name"], "author": m["author"], "description": m["description"], "kind": kind,
-            "zip": target.name, "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest(), **extra}
+            "zip": target.name, "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest(), "screenshots": screenshots(m), **extra}
+
+
+def screenshots(m):
+    """Its pictures: screenshots/<id>.jpg, then <id>-2.jpg, <id>-3.jpg and so on. Mirmire shows them before it's installed."""
+    name = re.compile(re.escape(m["id"]) + r"(-[2-6])?\.(png|jpe?g|webp)")
+    files = sorted((f for f in (ROOT / "screenshots").glob("*") if name.fullmatch(f.name)), key=lambda f: f.stem) if (ROOT / "screenshots").is_dir() else []
+    for f in files:
+        (DIST / "screenshots" / f.name).write_bytes(f.read_bytes())
+    return [f"screenshots/{f.name}" for f in files]
 
 
 def main():
@@ -172,7 +181,8 @@ def main():
     entries, failed, ids = [], False, set()
     if not only_check:
         (DIST / "previews").mkdir(parents=True, exist_ok=True)
-        for old in list(DIST.glob("*.zip")) + list((DIST / "previews").iterdir()):
+        (DIST / "screenshots").mkdir(exist_ok=True)
+        for old in list(DIST.glob("*.zip")) + list((DIST / "previews").iterdir()) + list((DIST / "screenshots").iterdir()):
             old.unlink()
 
     def report(where, problems, m):
@@ -196,6 +206,8 @@ def main():
         colors = {k: m["colors"][k] for k in SWATCH if k in m.get("colors", {})}
         preview = next((f for f in files if f.stem.lower() == "preview" and f.suffix.lower().lstrip(".") in IMAGES), None)
         extra = {"dark": bool(m.get("dark", True)), "colors": colors}
+        if m.get("bigPicture"):
+            extra["bigPicture"] = m["bigPicture"]
         if preview:
             name = f"previews/{m['id']}{preview.suffix.lower()}"
             (DIST / name).write_bytes(preview.read_bytes())
@@ -220,7 +232,7 @@ def main():
         if not report(f"linked/{path.name}", problems, m) or only_check:
             continue
         entries.append({"id": m["id"], "name": m["name"], "author": m["author"], "description": m["description"], "kind": m["kind"],
-                        "builder": m["builder"], "source": m["source"], "megabytes": m["megabytes"], "credit": m["credit"]})
+                        "builder": m["builder"], "source": m["source"], "megabytes": m["megabytes"], "credit": m["credit"], "screenshots": screenshots(m)})
 
     if failed:
         sys.exit(1)
