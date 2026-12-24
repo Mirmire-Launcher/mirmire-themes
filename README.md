@@ -18,6 +18,7 @@ Mirmire comes with 15 themes of its own. This catalog is where everyone else's g
 
 | Theme | What it looks like | By |
 |---|---|---|
+| [Homestead](#homestead) | A living pixel-art farm that follows your seasons, clock and weather, with carved wooden menus and its own music. Offers the Homestead Big Picture to go with it. **One of [Mirmire's special themes](https://github.com/Mirmire-Launcher/mirmire-specials):** listed in the app with these, but not open source, so its files aren't here. | Mirmire |
 | [Frost](themes/frost) | Clear glass cards, tiles and popups with bright rims over soft glows of icy blue, violet and teal. Offers the Frost Big Picture to go with it. | Mirmire |
 | [Neon Pocket](themes/neon-pocket) | Mint and violet on deep navy, with cut corners and a monospace face. Colors only: it keeps your wallpaper, icons and sounds. | Mirmire |
 | [Iconic](linked/iconic.json) | Character art for every console, with its own sounds and font. **Listed, not hosted:** Mirmire downloads it from the author's repository and converts it on your device. | [Siddy212](https://github.com/Siddy212/iconic-es-de) |
@@ -28,6 +29,14 @@ Mirmire comes with 15 themes of its own. This catalog is where everyone else's g
 |---|---|---|---|
 | [KyleBing](addons/kylebing) | Console icons | Clean drawings of each console, in color. These come with Mirmire, as the icons used when a theme or pack has none. | [KyleBing](https://github.com/KyleBing/retro-game-console-icons) and [RetroArch assets](https://github.com/libretro/retroarch-assets) contributors, CC BY 4.0 |
 | [Console Icon Pack](linked/steamgriddb-console.json) | Console icons | Game scenes with each console's logo. **Listed, not hosted:** Mirmire downloads it from SteamGridDB on your device. | [Zukadote](https://www.steamgriddb.com/collection/25735/icons) |
+
+### Homestead
+
+A pixel-art farm that lives alongside you: the trees turn with your seasons, the lanterns light at dusk, and when it rains outside, it rains on the farm. It has carved wooden menus, a drawn icon for each console, its own music and sounds, and an opening of its own when a game starts. When you install it, Mirmire asks whether to get the Homestead Big Picture too, before downloading anything. The first time, it also turns its music on (**Settings › Look** turns it off) and asks for your city, so the farm has your weather.
+
+It's about 95 MB and needs Mirmire 1.6.24 or later. Install it from **Settings › Themes** like any theme here. It comes from [mirmire-specials](https://github.com/Mirmire-Launcher/mirmire-specials), which has its downloads; its source isn't public, so it can't be changed with a pull request.
+
+![Homestead on the Home page: the snowy farm behind wooden panels](https://raw.githubusercontent.com/Mirmire-Launcher/mirmire-specials/dist/themes/screenshots/homestead.jpg)
 
 ### Frost
 
@@ -134,5 +143,6 @@ Themes and icon packs are pictures, sounds and settings: unlike plugins, they ru
 | **[mirmire](https://github.com/Mirmire-Launcher/mirmire)** | The launcher: releases, the user guide and the website |
 | **[mirmire-plugins](https://github.com/Mirmire-Launcher/mirmire-plugins)** | The plugin catalog: widgets and Big Picture styles |
 | **[mirmire-themes](https://github.com/Mirmire-Launcher/mirmire-themes)** | This catalog |
+| **[mirmire-specials](https://github.com/Mirmire-Launcher/mirmire-specials)** | Downloads of Mirmire's own special themes and plugins, such as Homestead, whose sources aren't public |
 | **[mirmire-dashboard](https://github.com/Mirmire-Launcher/mirmire-dashboard)** | The Home page and its plugins as a light dashboard app, without the games |
 | **[mirmire-cartouche](https://github.com/Mirmire-Launcher/mirmire-cartouche)** | The 3D Big Picture, an open-source fork of Cartouche |
