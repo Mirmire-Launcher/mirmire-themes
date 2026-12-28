@@ -20,6 +20,7 @@ Mirmire comes with 15 themes of its own. This catalog is where everyone else's g
 |---|---|---|
 | [Homestead](#homestead) | A living pixel-art farm that follows your seasons, clock and weather, with carved wooden menus and its own music. Offers the Homestead Big Picture to go with it. **One of [Mirmire's special themes](https://github.com/Mirmire-Launcher/mirmire-specials):** listed in the app with these, but not open source, so its files aren't here. | Mirmire |
 | [Paper Tiger](#paper-tiger) | A neon backstreet after hours, with a Japanese ticket machine for a menu, a lit icon for each console, your weather and its own music. Offers the Paper Tiger Big Picture to go with it. **One of Mirmire's special themes** too. | Mirmire |
+| [Seaglass](#seaglass) | A village by the sea: Home is a boardwalk with a house for every console, over cream panels and sea-green buttons, with its own music and the sound of the shore. Offers the Seaglass Big Picture to go with it. **One of Mirmire's special themes** too. | Mirmire |
 | [Frost](themes/frost) | Clear glass cards, tiles and popups with bright rims over soft glows of icy blue, violet and teal. Offers the Frost Big Picture to go with it. | Mirmire |
 | [Neon Pocket](themes/neon-pocket) | Mint and violet on deep navy, with cut corners and a monospace face. Colors only: it keeps your wallpaper, icons and sounds. | Mirmire |
 | [Iconic](linked/iconic.json) | Character art for every console, with its own sounds and font. **Listed, not hosted:** Mirmire downloads it from the author's repository and converts it on your device. | [Siddy212](https://github.com/Siddy212/iconic-es-de) |
@@ -46,6 +47,14 @@ A neon backstreet after hours. The menu is a Japanese ticket machine: pick a gam
 It's about 11 MB and needs Mirmire 1.6.27 or later for the ticket machine; from 1.6.24 it has the usual side menu instead. Install it from **Settings › Themes** like any theme here. It comes from [mirmire-specials](https://github.com/Mirmire-Launcher/mirmire-specials), which has its downloads; its source isn't public, so it can't be changed with a pull request.
 
 ![Paper Tiger's Home: a ticket machine with the last games played, and a ticket for the selected one](https://raw.githubusercontent.com/Mirmire-Launcher/mirmire-specials/main/images/paper-tiger-theme-home.jpg)
+
+### Seaglass
+
+A village by the sea. Home is a boardwalk: the game you're continuing on a card, and a house for every console beside it, while a crab walks the planks. Games open with a ferry crossing at sunset, the picture behind follows your clock from daylight to dusk and night, and the sound of the shore plays under its own music (**Settings › Look › Ocean volume** sets how loud). When you install it, Mirmire asks whether to get the Seaglass Big Picture too, before downloading anything. The first time, it also turns its music on (**Settings › Look** turns it off).
+
+It's about 10 MB and needs Mirmire 1.6.28 or later for the boardwalk and the ferry; an older one shows the usual Home instead. Install it from **Settings › Themes** like any theme here. It comes from [mirmire-specials](https://github.com/Mirmire-Launcher/mirmire-specials), which has its downloads; its source isn't public, so it can't be changed with a pull request.
+
+![Seaglass's Home: the game to continue on a card, and the boardwalk's houses below](https://raw.githubusercontent.com/Mirmire-Launcher/mirmire-specials/main/images/seaglass-theme-home.jpg)
 
 ### Frost
 
@@ -152,6 +161,6 @@ Themes and icon packs are pictures, sounds and settings: unlike plugins, they ru
 | **[mirmire](https://github.com/Mirmire-Launcher/mirmire)** | The launcher: releases, the user guide and the website |
 | **[mirmire-plugins](https://github.com/Mirmire-Launcher/mirmire-plugins)** | The plugin catalog: widgets and Big Picture styles |
 | **[mirmire-themes](https://github.com/Mirmire-Launcher/mirmire-themes)** | This catalog |
-| **[mirmire-specials](https://github.com/Mirmire-Launcher/mirmire-specials)** | Downloads of Mirmire's own special themes and plugins, such as Homestead and Paper Tiger, whose sources aren't public |
+| **[mirmire-specials](https://github.com/Mirmire-Launcher/mirmire-specials)** | Downloads of Mirmire's own special themes and plugins, such as Homestead, Paper Tiger and Seaglass, whose sources aren't public |
 | **[mirmire-dashboard](https://github.com/Mirmire-Launcher/mirmire-dashboard)** | The Home page and its plugins as a light dashboard app, without the games |
 | **[mirmire-cartouche](https://github.com/Mirmire-Launcher/mirmire-cartouche)** | The 3D Big Picture, an open-source fork of Cartouche |
