@@ -1,0 +1,53 @@
+{
+  "id": "porcelain",
+  "name": "Porcelain",
+  "author": "Mirmire",
+  "version": 1,
+  "description": "A console's home menu in white: glossy rounded tiles on pale ruled porcelain, a sky-blue cursor, soft mallet sounds and an easy afternoon tune. Offers the Porcelain Big Picture, with its pages of square tiles, dock of round buttons and a second screen of its own.",
+  "dark": false,
+  "bigPicture": "porcelain",
+  "colors": {
+    "primary": "#1BA5DE",
+    "onPrimary": "#FFFFFF",
+    "primaryContainer": "#D3EEFA",
+    "onPrimaryContainer": "#00384F",
+    "secondary": "#66747F",
+    "onSecondary": "#FFFFFF",
+    "secondaryContainer": "#E3E9EE",
+    "onSecondaryContainer": "#2B353D",
+    "tertiary": "#2FBFA8",
+    "onTertiary": "#FFFFFF",
+    "background": "#EEF2F5",
+    "onBackground": "#3B454E",
+    "surface": "#FFFFFF",
+    "onSurface": "#3B454E",
+    "surfaceVariant": "#E9EEF2",
+    "onSurfaceVariant": "#66737E",
+    "surfaceContainer": "#FFFFFF",
+    "surfaceContainerHigh": "#F0F4F7",
+    "outline": "#C5CED6",
+    "error": "#D8453B",
+    "lights": "#1BA5DE",
+    "lightsRight": "#7FD4F5"
+  },
+  "style": {
+    "cardShape": "rounded:20",
+    "cardBorder": "#C5CED6",
+    "borderWidth": 1,
+    "focusedBorderWidth": 3,
+    "focus": "frame",
+    "focusColor": "#1BA5DE",
+    "font": "sans",
+    "headerStyle": "PLAIN",
+    "navigation": "top",
+    "bezel": true
+  },
+  "assets": {
+    "wallpaper": "wallpaper.jpg"
+  },
+  "secondScreen": {
+    "background": "wallpaper",
+    "dim": 0.1,
+    "idle": "clock"
+  }
+}

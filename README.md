@@ -22,6 +22,7 @@ Mirmire comes with 15 themes of its own. This catalog is where everyone else's g
 | [Paper Tiger](#paper-tiger) | A neon backstreet after hours, with a Japanese ticket machine for a menu, a lit icon for each console, your weather and its own music. Offers the Paper Tiger Big Picture to go with it. **One of Mirmire's special themes** too. | Mirmire |
 | [Seaglass](#seaglass) | A village by the sea: Home is a boardwalk with a house for every console, over cream panels and sea-green buttons, with its own music and the sound of the shore. Offers the Seaglass Big Picture to go with it. **One of Mirmire's special themes** too. | Mirmire |
 | [Frost](themes/frost) | Clear glass cards, tiles and popups with bright rims over soft glows of icy blue, violet and teal. Offers the Frost Big Picture to go with it. | Mirmire |
+| [Porcelain](themes/porcelain) | A console's home menu in white: glossy rounded tiles on pale ruled porcelain, a sky-blue cursor, soft mallet sounds and an easy afternoon tune. Offers the Porcelain Big Picture to go with it. | Mirmire |
 | [Neon Pocket](themes/neon-pocket) | Mint and violet on deep navy, with cut corners and a monospace face. Colors only: it keeps your wallpaper, icons and sounds. | Mirmire |
 | [Iconic](linked/iconic.json) | Character art for every console, with its own sounds and font. **Listed, not hosted:** Mirmire downloads it from the author's repository and converts it on your device. | [Siddy212](https://github.com/Siddy212/iconic-es-de) |
 
@@ -61,6 +62,12 @@ It's about 10 MB and needs Mirmire 1.6.28 or later for the boardwalk and the fer
 Panes of clear glass over soft glows of icy blue, violet and teal: cards, tiles, Home panels and popups are see-through with a bright rim, and popups blur the screen behind them on Android 12 and later. When you install Frost, Mirmire asks whether to get the [Frost Big Picture](https://github.com/Mirmire-Launcher/mirmire-plugins/tree/main/plugins/frost) too, before downloading anything; **Just the theme** keeps the Big Picture you have.
 
 ![Frost on All games: see-through cards with bright rims over blue, violet and teal glows](screenshots/frost.jpg)
+
+### Porcelain
+
+A console's home menu in white: glossy rounded tiles and buttons on pale porcelain ruled with fine lines, dark slate text, a sky-blue cursor, soft mallet sounds and an easy tune of its own. When you install Porcelain, Mirmire asks whether to get the [Porcelain Big Picture](https://github.com/Mirmire-Launcher/mirmire-plugins#porcelain) too, before downloading anything; **Just the theme** keeps the Big Picture you have. With the theme on, a game that is starting shows its console's tile in the blue cursor while it opens.
+
+![Porcelain on Consoles: white rounded cards on pale ruled porcelain, with sky-blue buttons](screenshots/porcelain.jpg)
 
 ### Neon Pocket
 
